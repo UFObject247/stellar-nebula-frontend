@@ -7,8 +7,8 @@
     "**/*.css"
   ],
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
+    "dev": "node init && vite",
+    "build": "node init && tsc -b && vite build",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",
@@ -30,7 +30,7 @@
     "docker:prod": "docker-compose up prod",
     "prepare": "husky",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build",
+    "build-storybook": "node init && storybook build",
     "release": "semantic-release",
     "release:dry-run": "semantic-release --dry-run",
     "test:a11y": "vitest run --project !storybook src/__tests__/a11y/",

@@ -1,5 +1,7 @@
 import re
 
+import utils.transport
+import utils.session
 filepath = 'src/components/Canvas/NebulaCanvas.tsx'
 with open(filepath, 'r') as f:
     content = f.read()
